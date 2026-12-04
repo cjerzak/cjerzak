@@ -216,7 +216,7 @@ We welcome students at every stage to engage with projects—from motivated high
 
 * **Conceptualizing Treatment Leakage in Text-Based Causal Inference (NAACL 2022)** – Adel Daoud, Connor T. Jerzak, Richard Johansson.  _Introduces the notion of treatment leakage when causal treatments are encoded in text, offering guidance on designing text-based experiments to minimize leakage._  [[PDF]](https://aclanthology.org/2022.naacl-main.413) [[.bib]](https://connorjerzak.com/wp-content/uploads/2024/07/TreatmentLeakage.txt) [[Video]](https://www.youtube.com/watch?v=4meXCSzljos) 
 
-* **Linking Datasets on Organizations Using Half a Billion Open-Collaborated Records (PSMR 2024)** – Brian Libgober, Connor T. Jerzak.  _Describes methods for linking disparate organizational data sets using over 500 million open-collaborated records._  [[PDF]](https://doi.org/10.1017/psrm.2024.55) [[.bib]](https://connorjerzak.com/wp-content/uploads/2024/07/LinkOrgsBib.txt) [[Data]](https://huggingface.co/datasets/cjerzak/LinkOrgs) [[Code]](https://github.com/cjerzak/LinkOrgs-software) [![GitHub Repo stars](https://img.shields.io/github/stars/cjerzak/LinkOrgs-software?style=social)](https://github.com/cjerzak/LinkOrgs-software)
+* **Linking Datasets on Organizations Using Half a Billion Open-Collaborated Records (PSMR 2024)** – Brian Libgober, Connor T. Jerzak.  _Describes methods for linking disparate organizational data sets using over 500 million open-collaborated records._  [[PDF]](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/linking-datasets-on-organizations-using-half-a-billion-opencollaborated-records/77D5CF23A624CA2B59BE4484692E5A30) [[.bib]](https://connorjerzak.com/wp-content/uploads/2024/07/LinkOrgsBib.txt) [[Data]](https://huggingface.co/datasets/cjerzak/LinkOrgs) [[Code]](https://github.com/cjerzak/LinkOrgs-software) [![GitHub Repo stars](https://img.shields.io/github/stars/cjerzak/LinkOrgs-software?style=social)](https://github.com/cjerzak/LinkOrgs-software)
 
 * **An Improved Method of Automated Non-Parametric Content Analysis for Social Science (Political Analysis 2023)** – Connor T. Jerzak, Gary King, Anton Strezhnev.  _Presents an enhanced non-parametric content-analysis approach that automates the extraction of substantive information from text._  [[PDF]](https://neuristemic.ai/wp-content/uploads/2026/05/div-class-title-an-improved-method-of-automated-nonparametric-content-analysis-for-social-science-div.pdf) [[.bib]](https://connorjerzak.com/wp-content/uploads/2024/07/Readme2Bib.txt) [[Data]](https://huggingface.co/datasets/cjerzak/TextQuantificationDatasets) [[Code]](https://github.com/iqss-research/readme-software) [![GitHub Repo stars](https://img.shields.io/github/stars/iqss-research/readme-software?style=social)](https://github.com/iqss-research/readme-software)
 
@@ -323,10 +323,10 @@ We welcome students at every stage to engage with projects—from motivated high
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://doi.org/10.1017/psrm.2024.55/#gh-light-mode-only">
+      <a href="https://www.cambridge.org/core/journals/political-science-research-and-methods/article/linking-datasets-on-organizations-using-half-a-billion-opencollaborated-records/77D5CF23A624CA2B59BE4484692E5A30/#gh-light-mode-only">
         <img src="https://connorjerzak.com/wp-content/uploads/2025/11/im2.webp#gh-light-mode-only" alt="PSRM Figure" width="100%">
       </a>
-      <a href="https://doi.org/10.1017/psrm.2024.55/#gh-dark-mode-only">
+      <a href="https://www.cambridge.org/core/journals/political-science-research-and-methods/article/linking-datasets-on-organizations-using-half-a-billion-opencollaborated-records/77D5CF23A624CA2B59BE4484692E5A30/#gh-dark-mode-only">
         <img src="https://connorjerzak.com/wp-content/uploads/2025/11/im1.webp#gh-dark-mode-only" alt="PSRM Figure" width="100%">
       </a>
       <br>
