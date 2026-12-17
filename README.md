@@ -220,6 +220,10 @@ We welcome students at every stage to engage with projects—from motivated high
 
 * **An Improved Method of Automated Non-Parametric Content Analysis for Social Science (Political Analysis 2023)** – Connor T. Jerzak, Gary King, Anton Strezhnev.  _Presents an enhanced non-parametric content-analysis approach that automates the extraction of substantive information from text._  [[PDF]](https://neuristemic.ai/wp-content/uploads/2026/05/div-class-title-an-improved-method-of-automated-nonparametric-content-analysis-for-social-science-div.pdf) [[.bib]](https://connorjerzak.com/wp-content/uploads/2024/07/Readme2Bib.txt) [[Data]](https://huggingface.co/datasets/cjerzak/TextQuantificationDatasets) [[Code]](https://github.com/iqss-research/readme-software) [![GitHub Repo stars](https://img.shields.io/github/stars/iqss-research/readme-software?style=social)](https://github.com/iqss-research/readme-software)
 
+#### Optimization
+
+* **ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training (ICLR 2027)** – Omatharv Bharat Vaidya, Ashwin Vinod, Pedram Akbarian, Aditya Sai Ellendula, Connor T. Jerzak, Nhat Ho. _Adjusts each expert’s step size based on how closely Muon’s proposed update aligns with the current gradient, while preserving the update direction._ [[PDF]](https://arxiv.org/pdf/2610.04140) [[.bib]](https://neuristemic.ai/wp-content/uploads/2026/10/ExpertMuonBib.txt) [[Overview]](https://neuristemic.ai/expertmuon-compass/) [[Visual guide]](https://neuristemic.ai/wp-content/uploads/2026/11/ExpertMuon_Compass_Visual_Guide_v5.html)
+
 #### Planetary Causal Inference (Earth Observation & Machine Learning)
 
 * **Planetary Causal Inference: Understanding the Environment, Society, and Economy through Earth Observation and AI Systems (Cambridge University Press 2026+)** – Connor T. Jerzak, Adel Daoud.  _Book project on Planetary Causal Inference, capturing efforts in an emerging field to combine satellite imagery and planetary-scale data sources with localized studies, especially RCTs, to derive insights about causality._  [[More]](https://planetarycausalinference.org/book-launch/)
